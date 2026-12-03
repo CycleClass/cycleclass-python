@@ -33,6 +33,7 @@ Código das **missões** (exercícios) do curso gratuito de Python do CycleClass
 | 07 | Textos (strings): len, upper, lower, strip, replace, in e fatiamento | [assistir](https://youtu.be/QezgjRVpayo) | 13 Gerador de crachá · 14 Raio-X da senha · 15 Fábrica de hashtag |
 | 08 | Decisão: if e else, operadores de comparação e indentação | [assistir](https://youtu.be/inDVc3qfBD0) | 16 Par ou ímpar da louça · 17 Dá pra sacar? · 18 Hora extra |
 | 09 | Decisão: elif, and, or e not | [assistir](https://youtu.be/gBENLnJsEJE) | 19 Termômetro do café · 20 Aniversário de 29/02 · 21 Bhaskara completo |
+| 10 | Repetição: o loop while | [assistir](https://youtu.be/9eiCBfgyyU4) | 22 Nota válida · 23 Cofrinho · 24 Máquina de café |
 
 ---
 
