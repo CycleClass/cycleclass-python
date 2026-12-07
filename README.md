@@ -34,6 +34,7 @@ Código das **missões** (exercícios) do curso gratuito de Python do CycleClass
 | 08 | Decisão: if e else, operadores de comparação e indentação | [assistir](https://youtu.be/inDVc3qfBD0) | 16 Par ou ímpar da louça · 17 Dá pra sacar? · 18 Hora extra |
 | 09 | Decisão: elif, and, or e not | [assistir](https://youtu.be/gBENLnJsEJE) | 19 Termômetro do café · 20 Aniversário de 29/02 · 21 Bhaskara completo |
 | 10 | Repetição: o loop while | [assistir](https://youtu.be/9eiCBfgyyU4) | 22 Nota válida · 23 Cofrinho · 24 Máquina de café |
+| 11 | Repetição: o loop for e o range | [assistir](https://youtu.be/4MqunAOFUBg) | 25 Escala 12x36 · 26 Tabuada caprichada · 27 Soma até N |
 
 ---
 
