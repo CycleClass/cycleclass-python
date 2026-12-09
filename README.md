@@ -12,13 +12,13 @@ Código das **missões** (exercícios) do curso gratuito de Python do CycleClass
 
 ## O curso
 
-36 aulas em 3 níveis, 102 missões e 3 projetos:
+37 aulas em 3 níveis, 105 missões e 3 projetos:
 
 | Nível | Aulas | Temas | Projeto |
 |---|---|---|---|
-| 1 · Iniciante | 1 a 12 | print, variáveis, input, operadores, strings, if, while, for | Jogo de adivinhar |
-| 2 · Intermediário | 13 a 24 | listas, tuplas, dicionários, funções, módulos, erros, arquivos | Gerador de escala |
-| 3 · Orientação a Objetos | 25 a 36 | classes, herança, polimorfismo, composição, JSON, testes | Sistema de escalas |
+| 1 · Iniciante | 1 a 13 | print, variáveis, input, operadores, strings, if, while, for, laços aninhados, break, continue | Jogo de adivinhar |
+| 2 · Intermediário | 14 a 25 | listas, tuplas, dicionários, funções, módulos, erros, arquivos | Gerador de escala |
+| 3 · Orientação a Objetos | 26 a 37 | classes, herança, polimorfismo, composição, JSON, testes | Sistema de escalas |
 
 ## Aulas
 
@@ -35,6 +35,7 @@ Código das **missões** (exercícios) do curso gratuito de Python do CycleClass
 | 09 | Decisão: elif, and, or e not | [assistir](https://youtu.be/gBENLnJsEJE) | 19 Termômetro do café · 20 Aniversário de 29/02 · 21 Bhaskara completo |
 | 10 | Repetição: o loop while | [assistir](https://youtu.be/9eiCBfgyyU4) | 22 Nota válida · 23 Cofrinho · 24 Máquina de café |
 | 11 | Repetição: o loop for e o range | [assistir](https://youtu.be/4MqunAOFUBg) | 25 Escala 12x36 · 26 Tabuada caprichada · 27 Soma até N |
+| 12 | Repetição: laços aninhados, break e continue | [assistir](https://youtu.be/7NFjwQF9Xks) | 28 Tabuada em grade · 29 Calendário sem domingos · 30 Senha com 3 tentativas |
 
 ---
 
