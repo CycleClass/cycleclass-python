@@ -36,6 +36,7 @@ Código das **missões** (exercícios) do curso gratuito de Python do CycleClass
 | 10 | Repetição: o loop while | [assistir](https://youtu.be/9eiCBfgyyU4) | 22 Nota válida · 23 Cofrinho · 24 Máquina de café |
 | 11 | Repetição: o loop for e o range | [assistir](https://youtu.be/4MqunAOFUBg) | 25 Escala 12x36 · 26 Tabuada caprichada · 27 Soma até N |
 | 12 | Repetição: laços aninhados, break e continue | [assistir](https://youtu.be/7NFjwQF9Xks) | 28 Tabuada em grade · 29 Calendário sem domingos · 30 Senha com 3 tentativas |
+| 13 | Projeto: o jogo de adivinhar (random, while, if e break) | [assistir](https://youtu.be/QOiYuaxJMzI) | 31 Só 7 chances · 32 Níveis · 33 Recorde |
 
 ---
 
