@@ -1,7 +1,6 @@
 # Missão 37 - Pódio da corrida
 # Ordenar com sort e fatiar os 3 primeiros (lista de listas).
 
-# versão só com lista de listas (sem zip), como na aula
 corrida = []
 for i in range(5):
     nome = input("Nome: ")
