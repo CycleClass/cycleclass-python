@@ -38,6 +38,7 @@ Código das **missões** (exercícios) do curso gratuito de Python do CycleClass
 | 12 | Repetição: laços aninhados, break e continue | [assistir](https://youtu.be/7NFjwQF9Xks) | 28 Tabuada em grade · 29 Calendário sem domingos · 30 Senha com 3 tentativas |
 | 13 | Projeto: o jogo de adivinhar (random, while, if e break) | [assistir](https://youtu.be/QOiYuaxJMzI) | 31 Só 7 chances · 32 Níveis · 33 Recorde |
 | 14 | Listas: como guardar vários valores (índice, append, remove, len, in e for) | [assistir](https://youtu.be/qaS-8Z5NZ6o) | 34 Lista do mercado · 35 Boletim da turma · 36 Lista do churrasco |
+| 15 | Listas, parte 2: sort, sorted, fatiamento e list comprehension | [assistir](https://youtu.be/HyTYABFum2k) | 37 Pódio da corrida · 38 Grade da semana · 39 A peneira |
 
 ---
 
