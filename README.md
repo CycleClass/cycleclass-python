@@ -39,6 +39,7 @@ Código das **missões** (exercícios) do curso gratuito de Python do CycleClass
 | 13 | Projeto: o jogo de adivinhar (random, while, if e break) | [assistir](https://youtu.be/QOiYuaxJMzI) | 31 Só 7 chances · 32 Níveis · 33 Recorde |
 | 14 | Listas: como guardar vários valores (índice, append, remove, len, in e for) | [assistir](https://youtu.be/qaS-8Z5NZ6o) | 34 Lista do mercado · 35 Boletim da turma · 36 Lista do churrasco |
 | 15 | Listas, parte 2: sort, sorted, fatiamento e list comprehension | [assistir](https://youtu.be/sPF6YWc6rEs) | 37 Pódio da corrida · 38 Grade da semana · 39 A peneira |
+| 16 | Tuplas e conjuntos: tupla, desempacotar, set, add, in, união, interseção e diferença | [assistir](https://youtu.be/H4q1jp_SXi0) | 40 Roteiro de viagem · 41 Convidados sem repetir · 42 Duas receitas |
 
 ---
 
